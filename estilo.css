@@ -1,0 +1,27 @@
+.título-bem-vindo{
+    color: black;
+    
+}
+.conteiner-principal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.conteiner-intro{
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    gap: 10px;
+    border: solid;
+    border-radius: 50px;
+    padding: 15px 5px 15px 5px;
+    img{
+        border-radius: 180px;
+    }
+}
+
+body{
+    background-color: rgb(150, 145, 145);
+    width: 100%;
+    height: 100%;
+}
